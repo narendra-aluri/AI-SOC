@@ -1,0 +1,12 @@
+{
+  "total_logs": 92,
+  "today_logs": 92,
+  "critical_alerts": 36,
+  "_last_date": "2026-06-03",
+  "history": [
+    {
+      "date": "2026-06-03",
+      "count": 92
+    }
+  ]
+}

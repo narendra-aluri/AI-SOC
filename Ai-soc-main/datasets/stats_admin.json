@@ -1,0 +1,12 @@
+{
+  "total_logs": 259,
+  "today_logs": 259,
+  "critical_alerts": 97,
+  "history": [
+    {
+      "date": "2026-03-31",
+      "count": 259
+    }
+  ],
+  "_last_date": "2026-03-31"
+}
